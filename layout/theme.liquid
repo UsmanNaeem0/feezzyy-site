@@ -15,6 +15,9 @@
 
     {{ content_for_header }}
 
+    <!-- Feezish Production Assets -->
+    {{ 'index-C1UTVGKe.css' | asset_url | stylesheet_tag }}
+    
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
   </head>
 
@@ -22,5 +25,8 @@
     <main id="MainContent" role="main" tabindex="-1">
       {{ content_for_layout }}
     </main>
+
+    <!-- React App Mounting -->
+    <script type="module" src="{{ 'index-DGVWsykC.js' | asset_url }}"></script>
   </body>
 </html>
