@@ -4,7 +4,6 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <meta name="theme-color" content="">
     <link rel="canonical" href="{{ canonical_url }}">
     <link rel="preconnect" href="https://cdn.shopify.com" crossorigin>
 
@@ -16,28 +15,12 @@
 
     {{ content_for_header }}
 
-    <style>
-      :root {
-        --font-body-family: "Poppins", sans-serif;
-        --font-heading-family: "Playfair Display", serif;
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
   </head>
 
-  <body class="gradient">
-    <main id="MainContent" class="content-for-layout focus-none" role="main" tabindex="-1">
+  <body>
+    <main id="MainContent" role="main" tabindex="-1">
       {{ content_for_layout }}
     </main>
-
-    <script>
-      window.shopUrl = '{{ request.origin }}';
-      window.routes = {
-        cart_add_url: '{{ routes.cart_add_url }}',
-        cart_change_url: '{{ routes.cart_change_url }}',
-        cart_update_url: '{{ routes.cart_update_url }}',
-        cart_url: '{{ routes.cart_url }}',
-        predictive_search_url: '{{ routes.predictive_search_url }}'
-      };
-    </script>
   </body>
 </html>

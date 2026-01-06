@@ -1,7 +1,20 @@
+{% layout 'theme' %}
+
 <div class="feezish-home">
-  <!-- This is a placeholder for the Feezish React application home content -->
-  <div id="root"></div>
+  <div id="root">
+    <!-- The React application will mount here -->
+    <h1 style="text-align: center; padding: 50px; font-family: serif;">Feezish Skincare</h1>
+    <p style="text-align: center;">Loading our luxurious collection...</p>
+  </div>
 </div>
+
+<style>
+  .feezish-home {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+</style>
 
 {% schema %}
 {
