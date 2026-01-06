@@ -1,9 +1,32 @@
-<div id="root"></div>
+<div id="root" 
+  data-hero-image="{{ section.settings.hero_image | image_url }}"
+  data-welcome-text="{{ section.settings.welcome_text }}"
+>
+  <!-- React app mounts here -->
+</div>
 
 {% schema %}
 {
   "name": "Feezish App Root",
-  "settings": [],
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "hero_image",
+      "label": "Hero Background Image"
+    },
+    {
+      "type": "text",
+      "id": "welcome_text",
+      "label": "Welcome Heading",
+      "default": "Welcome to Feezish"
+    },
+    {
+      "type": "product_list",
+      "id": "featured_products",
+      "label": "Bestseller Products",
+      "limit": 4
+    }
+  ],
   "presets": [
     {
       "name": "Feezish App Root"
